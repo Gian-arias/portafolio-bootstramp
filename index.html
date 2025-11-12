@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inicio de Sesión</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      body {
+        background: linear-gradient(135deg, #007bff, #6610f2);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Segoe UI', sans-serif;
+      }
+      .login-card {
+        background-color: #fff;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        padding: 40px 30px;
+        width: 100%;
+        max-width: 380px;
+        text-align: center;
+      }
+      .login-card h2 {
+        font-weight: 700;
+        margin-bottom: 30px;
+        color: #343a40;
+      }
+      .form-control {
+        border-radius: 10px;
+      }
+      .btn-bragao {
+        background: linear-gradient(90deg, #007bff, #6610f2);
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        padding: 10px;
+        border-radius: 10px;
+        transition: 0.3s;
+      }
+      .btn-bragao:hover {
+        background: linear-gradient(90deg, #6610f2, #007bff);
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="login-card">
+      <h2>Iniciar Sesión</h2>
+      <form>
+        <div class="mb-3 text-start">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="email" placeholder="Ingresa tu correo" required>
+        </div>
+        <div class="mb-3 text-start">
+          <label for="password" class="form-label">Contraseña</label>
+          <input type="password" class="form-control" id="password" placeholder="Ingresa tu contraseña" required>
+        </div>
+        <button type="submit" class="btn btn-bragao w-100">Iniciar sesión</button>
+      </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
